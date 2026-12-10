@@ -13,5 +13,5 @@ console.log("Extension name:", extName);
 
 
 //i need path of the file test.txt
-console.log(__dirname);
+console.log(__dirname);//shows the path directory
 console.log('JoinedPath',__dirname+("/test.txt"));
