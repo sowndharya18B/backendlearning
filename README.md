@@ -10,7 +10,7 @@
 
 This repository contains my learning progress in Backend Development.
 
-## 2. Backend Development
+## Backend Development
 
 ### Technologies
 - Node.js
